@@ -5,24 +5,37 @@
 
 `display` プロパティで表示方法を指定できます。
 
+
 ```json
 {
-    "display": "fullscreen" // フルスクリーン表示になります
+    "display": "fullscreen"
 }
 
 {
-    "display": "standalone" // ネイティブアプリとよく似た状態になります
-                            // ナビゲーションバーは非表示になりますがステータスバーなどは表示されるかもしれません
+    "display": "standalone"
 }
 
 {
-    "display": "minimal-ui" // 簡素なUI付きでページを表示します
+    "display": "minimal-ui"
 }
 
 {
-    "display": "browser"    // ブラウザと同様の表示を行います
+    "display": "browser"
 }
 ```
+
+
+- fullscreen
+    - フルスクリーン表示になります
+- standalone
+    - ネイティブアプリとよく似た状態になります
+    - ナビゲーションバーは非表示になりますがステータスバーなどは表示されるかもしれません
+- minimal-ui
+    - 簡素なUI付きでページを表示します
+- browser
+    - ブラウザと同様の表示を行います
+
+
 
 CSS MediaQuery で display モードを判別するには以下のようにします。
 
@@ -50,10 +63,6 @@ fullscreenMode.onchange = (e) => { ... }
 
 if (fullscreenMode.matches) { ...  }
 ```
-
-
-
-
 
 
 
