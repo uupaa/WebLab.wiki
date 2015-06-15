@@ -1,3 +1,3 @@
 [Home](./Home)
 
-- WebAppManifest
+- [WebAppManifest](WebAppManifest)
