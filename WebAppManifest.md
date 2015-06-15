@@ -50,3 +50,7 @@ WebAppManifest を使用するためには、HTML に一行追加する必要が
     "orientation":  "langscape"
 }
 ```
+
+| Property                          |                        |
+|-----------------------------------|------------------------|
+| [display](WebAppManifest.display) | 表示方法を指定します     |
